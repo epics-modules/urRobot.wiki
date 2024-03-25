@@ -13,7 +13,8 @@ The primary method for controlling Universal Robots remotely is through connecti
 to various servers hosted on the robot's controller. The `ur_rtde` library breaks up functionality
 into four specific clients, or *interfaces*. For maximum flexibility, each interface in the
 `ur_rtde` library can be loaded separately and each accepts multiple connections,
-except the RTDE Control interface which you can only connect to in a single instance.
+except the RTDE Control interface which you can only connect to in a single instance. For an example
+on how to load all the available interfaces in a IOC startup script, see urRobotApp/iocsh/urRobot.iocsh
 
 ### Dashboard Interface
 
@@ -23,10 +24,10 @@ The dashboard interface provides the most basic functionality for controlling th
 - Releasing the breaks, closing popups, and restarting the safety configuration
 - Basic status information such as the robot's mode, runtime state, and safety status
 
-The dashboard interface can be loaded from and an EPICS IOC startup script as follows:
+Below is an example of how the dashboard interface can be loaded from and an EPICS IOC startup script:
 ```
-URDashboardConfig("$(DASH_INSTANCE=asyn_dash)", "$(IP)")
-dbLoadRecords("$(URROBOT)/db/dashboard.db", "P=$(PREFIX), R=$(ROBOT_NAME=), PORT=$(DASH_INSTANCE=asyn_dash), ADDR=0")
+URDashboardConfig("asyn_dash", "192.168.1.1")
+dbLoadRecords("$(URROBOT)/db/dashboard.db", "P=$(PREFIX), R=, PORT=asyn_dash, ADDR=0")
 ```
 
 
