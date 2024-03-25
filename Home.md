@@ -60,11 +60,22 @@ The RTDE Control Interface provides functions for moving the robot including:
 - Enabling/Disabling teach mode
 - Enabling/Disbaling freedrive mode
 
+Below is an example of how the RTDE Control interface can be loaded from an EPICS IOC startup script
+```
+RTDEControlConfig("asyn_rtde_ctrl", "192.168.1.1")
+dbLoadRecords("$(URROBOT)/db/rtde_control.db", "P=$(PREFIX), R=, PORT=asyn_rtde_ctrl, ADDR=0")
+```
 
 ### RTDE I/O Interface
 
 The RTDE I/O interface provides functions for settings the digital and analog output pins on the robot
 controller.
+
+Below is an example of how the RTDE I/O interface can be loaded from an EPICS IOC startup script
+```
+RTDEInOutConfig("asyn_rtde_io", "192.168.1.1")
+dbLoadRecords("$(URROBOT)/db/rtde_io.db", "P=$(PREFIX), R=, PORT=asyn_rtde_io, ADDR=0")
+```
 
 
 
