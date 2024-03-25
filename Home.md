@@ -24,7 +24,7 @@ The dashboard interface provides the most basic functionality for controlling th
 - Basic status information such as the robot's mode, runtime state, and safety status
 
 
-**RTDE Receive Interface**
+### RTDE Receive Interface
 
 The RTDE Receive Interface provides in-depth status information on the robot including:
 - Runtime state and safety mode
@@ -37,7 +37,7 @@ The RTDE Receive Interface provides in-depth status information on the robot inc
 - Analog inputs and outputs
 
 
-**RTDE Control Interface**
+### RTDE Control Interface
 
 The RTDE Control Interface provides functions for moving the robot including:
 - Sending custom URScripts to the robot
@@ -48,7 +48,7 @@ The RTDE Control Interface provides functions for moving the robot including:
 - Enabling/Disbaling freedrive mode
 
 
-**RTDE I/O Interface**
+### RTDE I/O Interface
 
 The RTDE I/O interface provides functions for settings the digital and analog output pins on the robot
 controller.
