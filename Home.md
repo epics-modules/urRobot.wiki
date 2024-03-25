@@ -43,6 +43,11 @@ The RTDE Receive Interface provides in-depth status information on the robot inc
 - Digital inputs and outputs
 - Analog inputs and outputs
 
+Below is an example of how the RTDE Receive interface can be loaded from an EPICS IOC startup script
+```
+RTDEReceiveConfig("asyn_rtde_recv", "192.168.1.1")
+dbLoadRecords("$(URROBOT)/db/rtde_receive.db", "P=$(PREFIX), R=, PORT=asyn_rtde_recv, ADDR=0")
+```
 
 ### RTDE Control Interface
 
