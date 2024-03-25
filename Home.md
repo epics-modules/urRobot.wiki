@@ -15,7 +15,7 @@ into four specific clients, or *interfaces*. For maximum flexibility, each inter
 `ur_rtde` library can be loaded separately and each accepts multiple connections,
 except the RTDE Control interface which you can only connect to in a single instance.
 
-**Dashboard Interface**
+### **Dashboard Interface**
 
 The dashboard interface provides the most basic functionality for controlling the robot such as:
 - Loading, playing, pausing, and stopping URP programs that are saved in the controller
