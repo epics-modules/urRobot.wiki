@@ -15,7 +15,7 @@ into four specific clients, or *interfaces*. For maximum flexibility, each inter
 `ur_rtde` library can be loaded separately and each accepts multiple connections,
 except the RTDE Control interface which you can only connect to in a single instance.
 
-For an example on how to load all the available interfaces in a IOC startup script, see urRobotApp/iocsh/urRobot.iocsh
+For an example on how to load all the available interfaces in a IOC startup script, see `urRobotApp/iocsh/urRobot.iocsh`
 
 ### Dashboard Interface
 
