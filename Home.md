@@ -1,1 +1,57 @@
-Welcome to the epics-urRobot wiki!
+# Overview
+
+This goal of this support package is to provide an interface for controlling a Universal Robots E-series
+robot arm through EPICS. It achieves this through an EPICS asyn layer on top of the [ur_rtde](https://gitlab.com/sdurobotics/ur_rtde) library. The basic idea is as follows: for each *interface* in the `ur_rtde`
+library, create an `asynPortDriver` with parameters corresponding to functions in the `ur_rtde` library.
+Then, create EPICS databases with asyn device types to connect EPICS records to each function call.
+This support module and the associated records can then be loaded into an EPICS IOC,
+enabling a user to control/monitor the robot by writing/reading EPICS PVs.
+
+
+## Interfaces
+The primary method for controlling Universal Robots remotely is through connecting a client
+to various servers hosted on the robot's controller. The `ur_rtde` library breaks up functionality
+into four specific clients, or *interfaces*. For maximum flexibility, each interface in the
+`ur_rtde` library can be loaded separately and each accepts multiple connections,
+except the RTDE Control interface which you can only connect to in a single instance.
+
+**Dashboard Interface**
+
+The dashboard interface provides the most basic functionality for controlling the robot such as:
+- Loading, playing, pausing, and stopping URP programs that are saved in the controller
+- Turning the robot and controller power on/off
+- Releasing the breaks, closing popups, and restarting the safety configuration
+- Basic status information such as the robot's mode, runtime state, and safety status
+
+
+**RTDE Receive Interface**
+
+The RTDE Receive Interface provides in-depth status information on the robot including:
+- Runtime state and safety mode
+- Joint positions, velocities, accelerations, moments, temperatures, currents, and voltages
+- TCP pose, speed, and force
+- Tool accelerometer reading
+- Momentum
+- Main controller and robot voltages and currents
+- Digital inputs and outputs
+- Analog inputs and outputs
+
+
+**RTDE Control Interface**
+
+The RTDE Control Interface provides functions for moving the robot including:
+- Sending custom URScripts to the robot
+- Moving individual joints to specified angles
+- Moving the end-effector a specified pose
+- Moving the end-effector through a series of waypoints
+- Enabling/Disabling teach mode
+- Enabling/Disbaling freedrive mode
+
+
+**RTDE I/O Interface**
+
+The RTDE I/O interface provides functions for settings the digital and analog output pins on the robot
+controller.
+
+
+
