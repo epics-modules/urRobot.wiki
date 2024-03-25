@@ -23,6 +23,12 @@ The dashboard interface provides the most basic functionality for controlling th
 - Releasing the breaks, closing popups, and restarting the safety configuration
 - Basic status information such as the robot's mode, runtime state, and safety status
 
+The dashboard interface can be loaded from and an EPICS IOC startup script as follows:
+```
+URDashboardConfig("$(DASH_INSTANCE=asyn_dash)", "$(IP)")
+dbLoadRecords("$(URROBOT)/db/dashboard.db", "P=$(PREFIX), R=$(ROBOT_NAME=), PORT=$(DASH_INSTANCE=asyn_dash), ADDR=0")
+```
+
 
 ### RTDE Receive Interface
 
