@@ -15,7 +15,10 @@ into four specific clients, or *interfaces*. For maximum flexibility, each inter
 `ur_rtde` library can be loaded separately and each accepts multiple connections,
 except the RTDE Control interface which you can only connect to in a single instance.
 
-For an example on how to load all the available interfaces in a IOC startup script, see `urRobotApp/iocsh/urRobot.iocsh`
+For an example on how to load all the available interfaces in a IOC startup script, see `urRobotApp/iocsh/urRobot.iocsh`.
+In short, each "Config" function such as `URDashboardConfig` takes a name for the asyn port to create for the interface
+and the IP address of the robot. Then to load the records, you must define the IOC prefix P, robot name R (can be an empty string),
+asyn port PORT, and asyn address ADDR (which is typically always zero).
 
 ### Dashboard Interface
 
