@@ -13,8 +13,9 @@ The primary method for controlling Universal Robots remotely is through connecti
 to various servers hosted on the robot's controller. The `ur_rtde` library breaks up functionality
 into four specific clients, or *interfaces*. For maximum flexibility, each interface in the
 `ur_rtde` library can be loaded separately and each accepts multiple connections,
-except the RTDE Control interface which you can only connect to in a single instance. For an example
-on how to load all the available interfaces in a IOC startup script, see urRobotApp/iocsh/urRobot.iocsh
+except the RTDE Control interface which you can only connect to in a single instance.
+
+For an example on how to load all the available interfaces in a IOC startup script, see urRobotApp/iocsh/urRobot.iocsh
 
 ### Dashboard Interface
 
