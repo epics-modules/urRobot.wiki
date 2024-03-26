@@ -60,7 +60,6 @@ The RTDE Control Interface provides functions for moving the robot including:
 - Moving individual joints to specified angles
 - Moving the end-effector a specified pose
 - Moving the end-effector through a series of waypoints
-- Enabling/Disabling teach mode
 - Enabling/Disbaling freedrive mode
 
 Below is an example of how the RTDE Control interface can be loaded from an EPICS IOC startup script
