@@ -24,7 +24,7 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 ### *Write*
 
 Note: All of the binary output (bo) records below are "triggers" and the VAL/RVAL
-fields do not matter. The associated funciton will be executed whenenver the records process.
+fields do not matter. The associated function will be executed whenever the records process.
 For example, to power on the robot `caput Dashboard:PowerOn 1` or `caput Dashboard:PowerOn.PROC 1`
 will both trigger the robot to power on.
 
