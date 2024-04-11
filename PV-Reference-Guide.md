@@ -5,7 +5,7 @@ Note that the `$(P)` and `$(R)` macros are the IOC prefix and robot name
 respectively which are provided when loading the EPICS databases.
 
 ## Dashboard
-\$\(P\)\$\(R\)
+
 ### *Read*
 
 **\$\(P\)\$\(R\)Connected (bi)**: 1 if dashboard interface is connected, otherwise 0  
