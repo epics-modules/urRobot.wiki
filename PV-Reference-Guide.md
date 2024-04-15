@@ -12,15 +12,15 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
 | Dashboard:Connected    | bi     | Connection status     |
-| Dashboard:IsProgramSaved    | bi     |      |
-| Dashboard:IsInRemoteControl    | bi     |      |
-| Dashboard:Running    | bi     | Program runnning status     |
-| Dashboard:PolyscopeVersion    | stringin     | Polyscope version     |
+| Dashboard:IsProgramSaved    | bi     |  1 if the currently loaded program is saved, otherwise 0    |
+| Dashboard:IsInRemoteControl    | bi     | 1 if the controller is in remote control mode, otherwise 0     |
+| Dashboard:Running    | bi     | 1 if the currently loaded program is running, otherwise 0    |
+| Dashboard:PolyscopeVersion    | stringin     | Polyscope version   |
 | Dashboard:SerialNumber    | stringin     | Serial number     |
 | Dashboard:ProgramState    | stringin     | Program state     |
 | Dashboard:RobotMode    | stringin     | Robot mode     |
 | Dashboard:RobotModel    | stringin     | Robot model     |
-| Dashboard:LoadedProgram    | stringin     | Loaded program     |
+| Dashboard:LoadedProgram    | stringin     | Current loaded program in the robot controller     |
 | Dashboard:SafetyStatus    | stringin     | Safety status     |
 
 ### *Write*
