@@ -44,4 +44,46 @@ will both trigger the robot to power on.
 **Dashboard:LoadURP (stringout)**: Attempts to load the provided URP program:
 e.g. `caput Dashboard:LoadURP my_program.urp` will load my\_program.urp if it exists in the
 robot controller's "/programs" directory.  
-**Dashboard:Popup (stringout)**: Produces a popup message of the given string on the teach pendent  
+**Dashboard:Popup (stringout)**: Produces a popup message of the given string on the teach pendent
+
+## RTDE Receive
+
+**Receive:Connected (bi):**
+**Receive:Disconnect (bo):**
+**Receive:Reconnect (bo):**
+**Receive:ControllerTimestamp (ai):**
+**Receive:SafetyStatusBits (ai):**
+**Receive:DigitalInputBits (ai):**
+**Receive:DigitalOutputBits (ai):**
+**Receive:RuntimeState (ai):**
+**Receive:RobotMode (ai):**
+**Receive:SafetyMode (ai):**
+**Receive:AnalogInput0 (ai):**
+**Receive:AnalogInput1 (ai):**
+**Receive:AnalogOutput0 (ai):**
+**Receive:AnalogOutput1 (ai):**
+**Receive:SpeedScaling (ai):**
+**Receive:TargetSpeedFraction (ai):**
+**Receive:ActualMomentum (ai):**
+**Receive:ActualMainVoltage (ai):**
+**Receive:ActualRobotVoltage (ai):**
+**Receive:ActualRobotCurrent (ai):**
+**Receive:ActualJointPositions (waveform):**
+**Receive:ActualJointVelocities (waveform):**
+**Receive:ActualJointCurrents (waveform):**
+**Receive:JointControlCurrents (waveform):**
+**Receive:ActualTCPPose (waveform):**
+**Receive:ActualTCPSpeed (waveform):**
+**Receive:ActualTCPForce (waveform):**
+**Receive:JointModes (waveform):**
+**Receive:ActualToolAccelerometer (waveform):**
+**Receive:TargetJointPositions (waveform):**
+**Receive:TargetJointVelocities (waveform):**
+**Receive:TargetJointAccelerations (waveform):**
+**Receive:TargetJointCurrents (waveform):**
+**Receive:TargetJointMoments (waveform):**
+**Receive:TargetTCPPose (waveform):**
+**Receive:TargetTCPSpeed (waveform):**
+**Receive:JointTemperatures (waveform):**
+**Receive:ActualJointVoltages (waveform):**
+
