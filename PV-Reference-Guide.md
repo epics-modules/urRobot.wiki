@@ -25,6 +25,10 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 ### *Write*
 
+Note: the binary output records below are "triggers" and the VAL/RVAL fields do not matter.
+For example, to play the currently loaded program in the robot controller, `caput Dashboard:Play 1`
+and `caput Dashboard:Play.PROC 1` will both work.
+
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
 | Dashboard:Play    | bo     | Plays the currently loaded program    |
