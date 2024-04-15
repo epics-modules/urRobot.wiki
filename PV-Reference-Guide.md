@@ -7,7 +7,7 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 Also note that the binary output records below are "triggers" and the VAL/RVAL fields do not matter. The associated
 functions will be called whenever the record processes. For example, to play the currently loaded program in the
-robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` will both work.
+robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (and even `caput Dashboard:Play 0`) will work.
 
 ## Dashboard
 
