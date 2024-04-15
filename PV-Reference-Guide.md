@@ -65,7 +65,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | Receive:AnalogOutput0    | ai     | Standard A0 output     |
 | Receive:AnalogOutput1    | ai     | Standard A1 output     |
 | Receive:SpeedScaling    | ai     | Speed scaling     |
-| Receive:TargetSpeedFraction    | ai     | Number between 0 and 1 to set the speed between 0 and 100%     |
+| Receive:TargetSpeedFraction    | ai     | Target speed between 0 and 1 corresponding to a value between 0% and 100% of the maximum speed     |
 | Receive:ActualMomentum    | ai     | Norm of Cartesian linear momentum     |
 | Receive:ActualMainVoltage    | ai     | Safety control board main voltage     |
 | Receive:ActualRobotVoltage    | ai     | Safety control board robot voltage     |
