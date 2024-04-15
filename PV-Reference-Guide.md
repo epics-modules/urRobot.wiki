@@ -90,7 +90,8 @@ robot controller's "/programs" directory.
 
 ### *Write*
 
-|Receive:Disconnect |(bo) | description goes here | 
-|Receive:Reconnect  |(bo) | description goes here |
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Receive:Connected    | bo     | RTDE Connection status     |
 
 
