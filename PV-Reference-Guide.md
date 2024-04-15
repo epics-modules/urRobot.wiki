@@ -49,49 +49,43 @@ robot controller's "/programs" directory.
 
 ## RTDE Receive
 
-### *Read*:
-
-**Receive:Connected (bi):** description goes here  
-**Receive:ControllerTimestamp (ai):** description goes here  
-**Receive:SafetyStatusBits (ai):** description goes here  
-**Receive:DigitalInputBits (ai):** description goes here  
-**Receive:DigitalOutputBits (ai):** description goes here  
-**Receive:RuntimeState (ai):** description goes here  
-**Receive:RobotMode (ai):** description goes here  
-**Receive:SafetyMode (ai):** description goes here  
-**Receive:AnalogInput0 (ai):** description goes here  
-**Receive:AnalogInput1 (ai):** description goes here  
-**Receive:AnalogOutput0 (ai):** description goes here  
-**Receive:AnalogOutput1 (ai):** description goes here  
-**Receive:SpeedScaling (ai):** description goes here  
-**Receive:TargetSpeedFraction (ai):** description goes here  
-**Receive:ActualMomentum (ai):** description goes here  
-**Receive:ActualMainVoltage (ai):** description goes here  
-**Receive:ActualRobotVoltage (ai):** description goes here  
-**Receive:ActualRobotCurrent (ai):** description goes here  
-**Receive:ActualJointPositions (waveform):** description goes here  
-**Receive:ActualJointVelocities (waveform):** description goes here  
-**Receive:ActualJointCurrents (waveform):** description goes here  
-**Receive:JointControlCurrents (waveform):** description goes here  
-**Receive:ActualTCPPose (waveform):** description goes here  
-**Receive:ActualTCPSpeed (waveform):** description goes here  
-**Receive:ActualTCPForce (waveform):** description goes here  
-**Receive:JointModes (waveform):** description goes here  
-**Receive:ActualToolAccelerometer (waveform):** description goes here  
-**Receive:TargetJointPositions (waveform):** description goes here  
-**Receive:TargetJointVelocities (waveform):** description goes here  
-**Receive:TargetJointAccelerations (waveform):** description goes here  
-**Receive:TargetJointCurrents (waveform):** description goes here  
-**Receive:TargetJointMoments (waveform):** description goes here  
-**Receive:TargetTCPPose (waveform):** description goes here  
-**Receive:TargetTCPSpeed (waveform):** description goes here  
-**Receive:JointTemperatures (waveform):** description goes here  
-**Receive:ActualJointVoltages (waveform):** description goes here  
-
-### *Write*
-
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
-| Receive:Connected    | bo     | RTDE Connection status     |
-
-
+| Receive:Connected    | bi     | RTDE Connection status     |
+| Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
+| Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
+| Receive:ControllerTimestamp    | ai     | Time since controller started     |
+| Receive:SafetyStatusBits    | ai     | Safety status bits     |
+| Receive:DigitalInputBits    | ai     | Digital input bits (18bits)     |
+| Receive:DigitalOutputBits    | ai     | Digital output bits (18bits)     |
+| Receive:RuntimeState    | ai     | Runtime state     |
+| Receive:RobotMode    | ai     | Robot mode     |
+| Receive:SafetyMode    | ai     | Safety mode     |
+| Receive:AnalogInput0    | ai     | Standard A0 input     |
+| Receive:AnalogInput1    | ai     | Standard A1 input     |
+| Receive:AnalogOutput0    | ai     | Standard A0 output     |
+| Receive:AnalogOutput1    | ai     | Standard A1 output     |
+| Receive:SpeedScaling    | ai     | Speed scaling     |
+| Receive:TargetSpeedFraction    | ai     | Target speed fraction     |
+| Receive:ActualMomentum    | ai     | Norm of Cartesian linear momentum     |
+| Receive:ActualMainVoltage    | ai     | Safety control board main voltage     |
+| Receive:ActualRobotVoltage    | ai     | Safety control board robot voltage     |
+| Receive:ActualRobotCurrent    | ai     | Safety control board robot current     |
+| Receive:ActualJointPositions    | waveform     | Actual joint positions     |
+| Receive:ActualJointVelocities    | waveform     | Actual joint velocities     |
+| Receive:ActualJointCurrents    | waveform     | Actual joint currents     |
+| Receive:JointControlCurrents    | waveform     | Joint control currents     |
+| Receive:ActualTCPPose    | waveform     | Actual TCP pose (x,y,z,r,p,y)     |
+| Receive:ActualTCPSpeed    | waveform     | Actual TCP speed     |
+| Receive:ActualTCPForce    | waveform     | Actual TCP force     |
+| Receive:JointModes    | waveform     | Joint control modes     |
+| Receive:ActualToolAccelerometer    | waveform     | Tool accelerometer (X,Y,Z)     |
+| Receive:TargetJointPositions    | waveform     | Target joint positions     |
+| Receive:TargetJointVelocities    | waveform     | Target joint speeds     |
+| Receive:TargetJointAccelerations    | waveform     | Target joint accelerations     |
+| Receive:TargetJointCurrents    | waveform     | Target joint currents     |
+| Receive:TargetJointMoments    | waveform     | Target joint currents     |
+| Receive:TargetTCPPose    | waveform     | Target TCP pose (x,y,z,r,p,y)     |
+| Receive:TargetTCPSpeed    | waveform     | Target TCP speed     |
+| Receive:JointTemperatures    | waveform     | Joint temperatures in celsius     |
+| Receive:ActualJointVoltages    | waveform     | Actual joint voltages     |
