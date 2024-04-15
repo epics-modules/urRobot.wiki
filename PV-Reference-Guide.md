@@ -5,7 +5,8 @@ Note that the PVs below will typically have a `$(P)` and `$(R)` macro which are 
 respectively which are provided when loading the EPICS databases. e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
 which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
-## Dashboard
+## RTDE Receive
+
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
 | Receive:Connected    | bi     | 1 if connected to RTDE Receive interface, otherwise 0     |
