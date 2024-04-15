@@ -46,44 +46,51 @@ e.g. `caput Dashboard:LoadURP my_program.urp` will load my\_program.urp if it ex
 robot controller's "/programs" directory.  
 **Dashboard:Popup (stringout)**: Produces a popup message of the given string on the teach pendent
 
+
 ## RTDE Receive
 
-**Receive:Connected (bi):** asdf  
-**Receive:Disconnect (bo):** asdf  
-**Receive:Reconnect (bo):** asdf  
-**Receive:ControllerTimestamp (ai):** asdf  
-**Receive:SafetyStatusBits (ai):** asdf  
-**Receive:DigitalInputBits (ai):** asdf  
-**Receive:DigitalOutputBits (ai):** asdf  
-**Receive:RuntimeState (ai):** asdf  
-**Receive:RobotMode (ai):** asdf  
-**Receive:SafetyMode (ai):** asdf  
-**Receive:AnalogInput0 (ai):** asdf  
-**Receive:AnalogInput1 (ai):** asdf  
-**Receive:AnalogOutput0 (ai):** asdf  
-**Receive:AnalogOutput1 (ai):** asdf  
-**Receive:SpeedScaling (ai):** asdf  
-**Receive:TargetSpeedFraction (ai):** asdf  
-**Receive:ActualMomentum (ai):** asdf  
-**Receive:ActualMainVoltage (ai):** asdf  
-**Receive:ActualRobotVoltage (ai):** asdf  
-**Receive:ActualRobotCurrent (ai):** asdf  
-**Receive:ActualJointPositions (waveform):** asdf  
-**Receive:ActualJointVelocities (waveform):** asdf  
-**Receive:ActualJointCurrents (waveform):** asdf  
-**Receive:JointControlCurrents (waveform):** asdf  
-**Receive:ActualTCPPose (waveform):** asdf  
-**Receive:ActualTCPSpeed (waveform):** asdf  
-**Receive:ActualTCPForce (waveform):** asdf  
-**Receive:JointModes (waveform):** asdf  
-**Receive:ActualToolAccelerometer (waveform):** asdf  
-**Receive:TargetJointPositions (waveform):** asdf  
-**Receive:TargetJointVelocities (waveform):** asdf  
-**Receive:TargetJointAccelerations (waveform):** asdf  
-**Receive:TargetJointCurrents (waveform):** asdf  
-**Receive:TargetJointMoments (waveform):** asdf  
-**Receive:TargetTCPPose (waveform):** asdf  
-**Receive:TargetTCPSpeed (waveform):** asdf  
-**Receive:JointTemperatures (waveform):** asdf  
-**Receive:ActualJointVoltages (waveform):** asdf  
+### *Read*:
+
+**Receive:Connected (bi):** description goes here  
+**Receive:ControllerTimestamp (ai):** description goes here  
+**Receive:SafetyStatusBits (ai):** description goes here  
+**Receive:DigitalInputBits (ai):** description goes here  
+**Receive:DigitalOutputBits (ai):** description goes here  
+**Receive:RuntimeState (ai):** description goes here  
+**Receive:RobotMode (ai):** description goes here  
+**Receive:SafetyMode (ai):** description goes here  
+**Receive:AnalogInput0 (ai):** description goes here  
+**Receive:AnalogInput1 (ai):** description goes here  
+**Receive:AnalogOutput0 (ai):** description goes here  
+**Receive:AnalogOutput1 (ai):** description goes here  
+**Receive:SpeedScaling (ai):** description goes here  
+**Receive:TargetSpeedFraction (ai):** description goes here  
+**Receive:ActualMomentum (ai):** description goes here  
+**Receive:ActualMainVoltage (ai):** description goes here  
+**Receive:ActualRobotVoltage (ai):** description goes here  
+**Receive:ActualRobotCurrent (ai):** description goes here  
+**Receive:ActualJointPositions (waveform):** description goes here  
+**Receive:ActualJointVelocities (waveform):** description goes here  
+**Receive:ActualJointCurrents (waveform):** description goes here  
+**Receive:JointControlCurrents (waveform):** description goes here  
+**Receive:ActualTCPPose (waveform):** description goes here  
+**Receive:ActualTCPSpeed (waveform):** description goes here  
+**Receive:ActualTCPForce (waveform):** description goes here  
+**Receive:JointModes (waveform):** description goes here  
+**Receive:ActualToolAccelerometer (waveform):** description goes here  
+**Receive:TargetJointPositions (waveform):** description goes here  
+**Receive:TargetJointVelocities (waveform):** description goes here  
+**Receive:TargetJointAccelerations (waveform):** description goes here  
+**Receive:TargetJointCurrents (waveform):** description goes here  
+**Receive:TargetJointMoments (waveform):** description goes here  
+**Receive:TargetTCPPose (waveform):** description goes here  
+**Receive:TargetTCPSpeed (waveform):** description goes here  
+**Receive:JointTemperatures (waveform):** description goes here  
+**Receive:ActualJointVoltages (waveform):** description goes here  
+
+### *Write*
+
+**Receive:Disconnect (bo):** description goes here  
+**Receive:Reconnect (bo):** description goes here  
+
 
