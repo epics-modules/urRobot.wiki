@@ -5,6 +5,10 @@ Note that the PVs below will typically have a `$(P)` and `$(R)` macro which are 
 respectively which are provided when loading the EPICS databases. e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
 which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
+Also note that the binary output records below are "triggers" and the VAL/RVAL fields do not matter. The associated
+functions will be called whenever the record processes. For example, to play the currently loaded program in the
+robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` will both work.
+
 ## Dashboard
 
 ### *Read*
@@ -24,10 +28,6 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 | Dashboard:SafetyStatus    | stringin     | Safety status     |
 
 ### *Write*
-
-Note: the binary output records below are "triggers" and the VAL/RVAL fields do not matter.
-For example, to play the currently loaded program in the robot controller, `caput Dashboard:Play 1`
-and `caput Dashboard:Play.PROC 1` will both work.
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
