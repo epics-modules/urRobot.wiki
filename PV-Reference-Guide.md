@@ -27,20 +27,20 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
-| Dashboard:Play    | bo     | Play program     |
-| Dashboard:Stop    | bo     | Stop program     |
-| Dashboard:Pause    | bo     | Pause program     |
-| Dashboard:Connect    | bo     | Connects to dashboard server     |
-| Dashboard:Disconnect    | bo     | Closes connection     |
+| Dashboard:Play    | bo     | Plays the currently loaded program    |
+| Dashboard:Stop    | bo     | Stops the running program     |
+| Dashboard:Pause    | bo     | Pause running program     |
+| Dashboard:Connect    | bo     | Connects to the dashboard server     |
+| Dashboard:Disconnect    | bo     | Closes connection to the dashboard server     |
 | Dashboard:Shutdown    | bo     | Shuts down robot and controller     |
-| Dashboard:ClosePopup    | bo     | Close popup     |
-| Dashboard:CloseSafetyPopup    | bo     | Close safety popup     |
+| Dashboard:ClosePopup    | bo     | Closes popup on the teach pendant     |
+| Dashboard:CloseSafetyPopup    | bo     | Closes safety popup on the teach pendant     |
 | Dashboard:PowerOn    | bo     | Powers on the robot     |
 | Dashboard:PowerOff    | bo     | Powers off the robot     |
 | Dashboard:BrakeRelease    | bo     | Releases brakes     |
 | Dashboard:UnlockProtectiveStop    | bo     | Unlocks protective stop     |
 | Dashboard:RestartSafety    | bo     | Restarts safety, power off robot     |
-| Dashboard:Popup    | stringout     | Popup message     |
+| Dashboard:Popup    | stringout     | Generates a popup message on the teach pendant with the provided string     |
 | Dashboard:LoadURP    | stringout     | Loads a URP program saved in the robot controller, e.g. `caput Dashboard:LoadURP my_program.urp` loads the program "/programs/my_program.urp" from the robot controller if the program exists |
 
 
