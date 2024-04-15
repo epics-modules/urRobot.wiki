@@ -11,7 +11,7 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
-| Dashboard:Connected    | bi     | Connection status     |
+| Dashboard:Connected    | bi     | 1 if connected to the dashboard client, otherwise 0     |
 | Dashboard:IsProgramSaved    | bi     |  1 if the currently loaded program is saved, otherwise 0    |
 | Dashboard:IsInRemoteControl    | bi     | 1 if the controller is in remote control mode, otherwise 0     |
 | Dashboard:Running    | bi     | 1 if the currently loaded program is running, otherwise 0    |
