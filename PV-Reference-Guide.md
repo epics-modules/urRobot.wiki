@@ -48,42 +48,42 @@ robot controller's "/programs" directory.
 
 ## RTDE Receive
 
-**Receive:Connected (bi):**
-**Receive:Disconnect (bo):**
-**Receive:Reconnect (bo):**
-**Receive:ControllerTimestamp (ai):**
-**Receive:SafetyStatusBits (ai):**
-**Receive:DigitalInputBits (ai):**
-**Receive:DigitalOutputBits (ai):**
-**Receive:RuntimeState (ai):**
-**Receive:RobotMode (ai):**
-**Receive:SafetyMode (ai):**
-**Receive:AnalogInput0 (ai):**
-**Receive:AnalogInput1 (ai):**
-**Receive:AnalogOutput0 (ai):**
-**Receive:AnalogOutput1 (ai):**
-**Receive:SpeedScaling (ai):**
-**Receive:TargetSpeedFraction (ai):**
-**Receive:ActualMomentum (ai):**
-**Receive:ActualMainVoltage (ai):**
-**Receive:ActualRobotVoltage (ai):**
-**Receive:ActualRobotCurrent (ai):**
-**Receive:ActualJointPositions (waveform):**
-**Receive:ActualJointVelocities (waveform):**
-**Receive:ActualJointCurrents (waveform):**
-**Receive:JointControlCurrents (waveform):**
-**Receive:ActualTCPPose (waveform):**
-**Receive:ActualTCPSpeed (waveform):**
-**Receive:ActualTCPForce (waveform):**
-**Receive:JointModes (waveform):**
-**Receive:ActualToolAccelerometer (waveform):**
-**Receive:TargetJointPositions (waveform):**
-**Receive:TargetJointVelocities (waveform):**
-**Receive:TargetJointAccelerations (waveform):**
-**Receive:TargetJointCurrents (waveform):**
-**Receive:TargetJointMoments (waveform):**
-**Receive:TargetTCPPose (waveform):**
-**Receive:TargetTCPSpeed (waveform):**
-**Receive:JointTemperatures (waveform):**
-**Receive:ActualJointVoltages (waveform):**
+**Receive:Connected (bi):** asdf  
+**Receive:Disconnect (bo):** asdf  
+**Receive:Reconnect (bo):** asdf  
+**Receive:ControllerTimestamp (ai):** asdf  
+**Receive:SafetyStatusBits (ai):** asdf  
+**Receive:DigitalInputBits (ai):** asdf  
+**Receive:DigitalOutputBits (ai):** asdf  
+**Receive:RuntimeState (ai):** asdf  
+**Receive:RobotMode (ai):** asdf  
+**Receive:SafetyMode (ai):** asdf  
+**Receive:AnalogInput0 (ai):** asdf  
+**Receive:AnalogInput1 (ai):** asdf  
+**Receive:AnalogOutput0 (ai):** asdf  
+**Receive:AnalogOutput1 (ai):** asdf  
+**Receive:SpeedScaling (ai):** asdf  
+**Receive:TargetSpeedFraction (ai):** asdf  
+**Receive:ActualMomentum (ai):** asdf  
+**Receive:ActualMainVoltage (ai):** asdf  
+**Receive:ActualRobotVoltage (ai):** asdf  
+**Receive:ActualRobotCurrent (ai):** asdf  
+**Receive:ActualJointPositions (waveform):** asdf  
+**Receive:ActualJointVelocities (waveform):** asdf  
+**Receive:ActualJointCurrents (waveform):** asdf  
+**Receive:JointControlCurrents (waveform):** asdf  
+**Receive:ActualTCPPose (waveform):** asdf  
+**Receive:ActualTCPSpeed (waveform):** asdf  
+**Receive:ActualTCPForce (waveform):** asdf  
+**Receive:JointModes (waveform):** asdf  
+**Receive:ActualToolAccelerometer (waveform):** asdf  
+**Receive:TargetJointPositions (waveform):** asdf  
+**Receive:TargetJointVelocities (waveform):** asdf  
+**Receive:TargetJointAccelerations (waveform):** asdf  
+**Receive:TargetJointCurrents (waveform):** asdf  
+**Receive:TargetJointMoments (waveform):** asdf  
+**Receive:TargetTCPPose (waveform):** asdf  
+**Receive:TargetTCPSpeed (waveform):** asdf  
+**Receive:JointTemperatures (waveform):** asdf  
+**Receive:ActualJointVoltages (waveform):** asdf  
 
