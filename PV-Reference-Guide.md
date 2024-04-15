@@ -45,6 +45,8 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | Dashboard:Popup    | stringout     | Generates a popup message on the teach pendant with the provided string     |
 | Dashboard:LoadURP    | stringout     | Loads a URP program saved in the robot controller, e.g. `caput Dashboard:LoadURP my_program.urp` loads the program "/programs/my_program.urp" from the robot controller if the program exists |
 
+***
+
 
 ## RTDE Receive
 
@@ -95,6 +97,9 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 |-------------- | -------------- | -------------- |
 | Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
 | Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
+
+
+***
 
 
 ## RTDE I/O 
