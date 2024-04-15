@@ -1,5 +1,3 @@
-# PV Reference Guide
-
 This page describes the available process variables included in the databases provided with the urRobot EPICS support module.
 Note that the PVs below will typically have a `$(P)` and `$(R)` macro which are the IOC prefix and robot name
 respectively which are provided when loading the EPICS databases. e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
