@@ -37,11 +37,11 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 | Dashboard:CloseSafetyPopup    | bo     | Close safety popup     |
 | Dashboard:PowerOn    | bo     | Powers on the robot     |
 | Dashboard:PowerOff    | bo     | Powers off the robot     |
-| Dashboard:BrakeRelease    | bo     | Release breaks     |
+| Dashboard:BrakeRelease    | bo     | Releases brakes     |
 | Dashboard:UnlockProtectiveStop    | bo     | Unlocks protective stop     |
 | Dashboard:RestartSafety    | bo     | Restarts safety, power off robot     |
 | Dashboard:Popup    | stringout     | Popup message     |
-| Dashboard:LoadURP    | stringout     | Loads a URP program     |
+| Dashboard:LoadURP    | stringout     | Loads a URP program saved in the robot controller, e.g. `caput Dashboard:LoadURP my_program.urp` loads the program "/programs/my_program.urp" from the robot controller if the program exists |
 
 
 ## RTDE Receive
