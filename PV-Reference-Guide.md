@@ -90,7 +90,7 @@ robot controller's "/programs" directory.
 
 ### *Write*
 
-**Receive:Disconnect (bo):** description goes here  
-**Receive:Reconnect (bo):** description goes here  
+|Receive:Disconnect |(bo) | description goes here | 
+|Receive:Reconnect  |(bo) | description goes here |
 
 
