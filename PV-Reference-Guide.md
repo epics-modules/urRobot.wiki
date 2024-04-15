@@ -95,3 +95,35 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 |-------------- | -------------- | -------------- |
 | Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
 | Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
+
+
+## RTDE I/O 
+
+### *Write*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| IO:SpeedSlider    | ao     | Number between 0 and 1 to set the speed between 0% and 100% of the maximum speed     |
+| IO:SetVoltageAnalogOut0    | ao     | Analog output voltage 0     |
+| IO:SetVoltageAnalogOut1    | ao     | Analog output voltage 1     |
+| IO:SetCurrentAnalogOut0    | ao     | Analog output current 0     |
+| IO:SetCurrentAnalogOut1    | ao     | Analog output current 1     |
+| IO:SetStandardDigitalOut0    | bo     | Standard digital output 0     |
+| IO:SetStandardDigitalOut1    | bo     | Standard digital output 1     |
+| IO:SetStandardDigitalOut2    | bo     | Standard digital output 2     |
+| IO:SetStandardDigitalOut3    | bo     | Standard digital output 3     |
+| IO:SetStandardDigitalOut4    | bo     | Standard digital output 4     |
+| IO:SetStandardDigitalOut5    | bo     | Standard digital output 5     |
+| IO:SetStandardDigitalOut6    | bo     | Standard digital output 6     |
+| IO:SetStandardDigitalOut7    | bo     | Standard digital output 7     |
+| IO:SetConfigurableDigitalOut0    | bo     | Configurable digital output 0     |
+| IO:SetConfigurableDigitalOut1    | bo     | Configurable digital output 1     |
+| IO:SetConfigurableDigitalOut2    | bo     | Configurable digital output 2     |
+| IO:SetConfigurableDigitalOut3    | bo     | Configurable digital output 3     |
+| IO:SetConfigurableDigitalOut4    | bo     | Configurable digital output 4     |
+| IO:SetConfigurableDigitalOut5    | bo     | Configurable digital output 5     |
+| IO:SetConfigurableDigitalOut6    | bo     | Configurable digital output 6     |
+| IO:SetConfigurableDigitalOut7    | bo     | Configurable digital output 7     |
+| IO:SetToolDigitalOut0    | bo     | Tool digital output 0     |
+| IO:SetToolDigitalOut1    | bo     | Tool digital output 1     |
+
