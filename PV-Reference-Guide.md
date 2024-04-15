@@ -7,11 +7,11 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 ## RTDE Receive
 
+### *Read*
+
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
 | Receive:Connected    | bi     | 1 if connected to RTDE Receive interface, otherwise 0     |
-| Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
-| Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
 | Receive:ControllerTimestamp    | ai     | Time since controller started     |
 | Receive:SafetyStatusBits    | ai     | Bits 0-10: Is normal mode, Is reduced mode, Is protective stopped, Is recovery mode, Is safeguard stopped, Is system emergency stopped, Is robot emergency stopped, Is emergency stopped, Is violation, Is fault, Is stopped due to safety      |
 | Receive:DigitalInputBits    | ai     | Digital input bits (18bits)     |
@@ -47,3 +47,10 @@ which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 | Receive:TargetTCPSpeed    | waveform     | Target TCP speed     |
 | Receive:JointTemperatures    | waveform     | Joint temperatures in celsius     |
 | Receive:ActualJointVoltages    | waveform     | Actual joint voltages     |
+
+### *Write*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
+| Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
