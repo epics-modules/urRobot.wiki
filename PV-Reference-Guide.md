@@ -1,6 +1,6 @@
 This page describes the available process variables included in the databases provided with the urRobot EPICS support module.
-Note that the PVs below will typically have a `$(P)` and `$(R)` macro which are the IOC prefix and robot name
-respectively which are provided when loading the EPICS databases. e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
+Note that the PVs below will typically have a `$(P)` and `$(R)` macro in their name which are the IOC prefix and robot name
+respectively which are provided when loading the EPICS databases (but could be empty strings). e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
 which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 Also note that the binary output records below are "triggers" and the VAL/RVAL fields do not matter. The associated
