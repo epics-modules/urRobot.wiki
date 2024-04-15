@@ -5,6 +5,45 @@ Note that the PVs below will typically have a `$(P)` and `$(R)` macro which are 
 respectively which are provided when loading the EPICS databases. e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
 which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
+## Dashboard
+
+### *Read*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Dashboard:Connected    | bi     | Connection status     |
+| Dashboard:IsProgramSaved    | bi     |      |
+| Dashboard:IsInRemoteControl    | bi     |      |
+| Dashboard:Running    | bi     | Program runnning status     |
+| Dashboard:PolyscopeVersion    | stringin     | Polyscope version     |
+| Dashboard:SerialNumber    | stringin     | Serial number     |
+| Dashboard:ProgramState    | stringin     | Program state     |
+| Dashboard:RobotMode    | stringin     | Robot mode     |
+| Dashboard:RobotModel    | stringin     | Robot model     |
+| Dashboard:LoadedProgram    | stringin     | Loaded program     |
+| Dashboard:SafetyStatus    | stringin     | Safety status     |
+
+### *Write*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Dashboard:Play    | bo     | Play program     |
+| Dashboard:Stop    | bo     | Stop program     |
+| Dashboard:Pause    | bo     | Pause program     |
+| Dashboard:Connect    | bo     | Connects to dashboard server     |
+| Dashboard:Disconnect    | bo     | Closes connection     |
+| Dashboard:Shutdown    | bo     | Shuts down robot and controller     |
+| Dashboard:ClosePopup    | bo     | Close popup     |
+| Dashboard:CloseSafetyPopup    | bo     | Close safety popup     |
+| Dashboard:PowerOn    | bo     | Powers on the robot     |
+| Dashboard:PowerOff    | bo     | Powers off the robot     |
+| Dashboard:BrakeRelease    | bo     | Release breaks     |
+| Dashboard:UnlockProtectiveStop    | bo     | Unlocks protective stop     |
+| Dashboard:RestartSafety    | bo     | Restarts safety, power off robot     |
+| Dashboard:Popup    | stringout     | Popup message     |
+| Dashboard:LoadURP    | stringout     | Loads a URP program     |
+
+
 ## RTDE Receive
 
 ### *Read*
