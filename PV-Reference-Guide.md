@@ -6,67 +6,24 @@ respectively which are provided when loading the EPICS databases. e.g. `dbLoadRe
 which would result is PVs like "MyIOC:robot1:Dashboard:Connected"
 
 ## Dashboard
-### *Read*
-
-**Dashboard:Connected (bi)**: 1 if dashboard interface is connected, otherwise 0  
-**Dashboard:Running (bi)**: 1 if loaded program is running, otherwise 0  
-**Dashboard:IsProgramSaved (bi)**: 1 if loaded program is saved, otherwise 0  
-**Dashboard:IsInRemoteControl (bi)**: 1 if controller is in remote control mode, otherwise 0  
-**Dashboard:PolyscopeVersion (stringin)**: Version of PolyScope in the robot controller  
-**Dashboard:SerialNumber (stringin)**: Serial number of the robot  
-**Dashboard:ProgramState (stringin)**: Runtime state of the loaded program  
-**Dashboard:RobotMode (stringin)**: Robot mode  
-**Dashboard:RobotModel (stringin)**: Robot model  
-**Dashboard:LoadedProgram (stringin)**: Currently loaded URP program  
-**Dashboard:SafetyStatus (stringin)**: Safety status of the robot
-
-
-### *Write*
-
-Note: All of the binary output (bo) records below are "triggers" and the VAL/RVAL
-fields do not matter. The associated function will be executed whenever the records process.
-For example, to power on the robot `caput Dashboard:PowerOn 1` or `caput Dashboard:PowerOn.PROC 1`
-will both trigger the robot to power on.
-
-**Dashboard:Connect (bo)**: Connects to the dashboard interface  
-**Dashboard:Play (bo)**: Plays the currently loaded program  
-**Dashboard:Stop (bo)**: Stops the currently running program  
-**Dashboard:Pause (bo)**: Pauses the currently running program  
-**Dashboard:Disconnect (bo)**: Disconnects from the dashboard interface  
-**Dashboard:Shutdown (bo)**: Shuts down the robot and robot controller  
-**Dashboard:ClosePopup (bo)**: Closes a popup on the teach pendent  
-**Dashboard:CloseSafetyPopup (bo)**: Closes a safety popup on the teach pendent  
-**Dashboard:PowerOn (bo)**: Powers on the robot  
-**Dashboard:PowerOff (bo)**: Powers off the robot  
-**Dashboard:BrakeRelease (bo)**: Releases the brakes on the robot  
-**Dashboard:UnlockProtectiveStop (bo)**: Unlocks a protective stop   
-**Dashboard:RestartSafety (bo)**: Restarts the safety configuration in the event of a fault  
-**Dashboard:LoadURP (stringout)**: Attempts to load the provided URP program:
-e.g. `caput Dashboard:LoadURP my_program.urp` will load my\_program.urp if it exists in the
-robot controller's "/programs" directory.  
-**Dashboard:Popup (stringout)**: Produces a popup message of the given string on the teach pendent
-
-
-## RTDE Receive
-
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
-| Receive:Connected    | bi     | RTDE Connection status     |
+| Receive:Connected    | bi     | 1 if connected to RTDE Receive interface, otherwise 0     |
 | Receive:Disconnect    | bo     | Disconnects from the RTDE interface     |
 | Receive:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
 | Receive:ControllerTimestamp    | ai     | Time since controller started     |
-| Receive:SafetyStatusBits    | ai     | Safety status bits     |
+| Receive:SafetyStatusBits    | ai     | Bits 0-10: Is normal mode, Is reduced mode, Is protective stopped, Is recovery mode, Is safeguard stopped, Is system emergency stopped, Is robot emergency stopped, Is emergency stopped, Is violation, Is fault, Is stopped due to safety      |
 | Receive:DigitalInputBits    | ai     | Digital input bits (18bits)     |
 | Receive:DigitalOutputBits    | ai     | Digital output bits (18bits)     |
-| Receive:RuntimeState    | ai     | Runtime state     |
-| Receive:RobotMode    | ai     | Robot mode     |
+| Receive:RuntimeState    | ai     | Bits 0-5: Stopping, Stopped, Playing, Pausing, Paused, Resuming     |
+| Receive:RobotMode    | ai     | -1=NO CONTROLLER, 0=DISCONNECTED, 1=CONFIRM SAFETY, 2=BOOTING, 3=POWER OFF, 4=POWER ON, 5=IDLE, 6=BACKDRIVE, 7=RUNNING, 8=UPDATING FIRMWARE      |
 | Receive:SafetyMode    | ai     | Safety mode     |
 | Receive:AnalogInput0    | ai     | Standard A0 input     |
 | Receive:AnalogInput1    | ai     | Standard A1 input     |
 | Receive:AnalogOutput0    | ai     | Standard A0 output     |
 | Receive:AnalogOutput1    | ai     | Standard A1 output     |
 | Receive:SpeedScaling    | ai     | Speed scaling     |
-| Receive:TargetSpeedFraction    | ai     | Target speed fraction     |
+| Receive:TargetSpeedFraction    | ai     | Number between 0 and 1 to set the speed between 0 and 100%     |
 | Receive:ActualMomentum    | ai     | Norm of Cartesian linear momentum     |
 | Receive:ActualMainVoltage    | ai     | Safety control board main voltage     |
 | Receive:ActualRobotVoltage    | ai     | Safety control board robot voltage     |
