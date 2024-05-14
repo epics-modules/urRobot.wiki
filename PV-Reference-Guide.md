@@ -1,4 +1,3 @@
-
 This page describes the available process variables included in the databases provided with the urRobot EPICS support module.
 Note that the PVs below will typically have a `$(P)` and `$(R)` macro in their name which are the IOC prefix and robot name
 respectively which are provided when loading the EPICS databases (but could be empty strings). e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
@@ -8,7 +7,7 @@ Also note that the binary output records below are "triggers" and the VAL/RVAL f
 functions will be called whenever the record processes. For example, to play the currently loaded program in the
 robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (and even `caput Dashboard:Play 0`) will work.
 
-## Dashboard
+## dashboard.db
 
 ### *Inputs*
 
@@ -49,7 +48,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 ***
 
 
-## RTDE Receive
+## rtde_receive.db
 
 ### *Inputs*
 
@@ -102,7 +101,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ***
 
-## RTDE Control
+## rtde_control.db
 
 ### *Inputs*
 
@@ -199,7 +198,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 ***
 
 
-## RTDE I/O 
+## rtde_io.db
 
 ### *Outputs*
 
@@ -231,7 +230,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ***
 
-## Robotiq Gripper
+## robotiq_gripper.db
 
 ### *Inputs*
 | Record  | Type   | Description   |
