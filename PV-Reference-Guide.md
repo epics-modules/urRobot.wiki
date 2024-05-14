@@ -1,3 +1,4 @@
+
 This page describes the available process variables included in the databases provided with the urRobot EPICS support module.
 Note that the PVs below will typically have a `$(P)` and `$(R)` macro in their name which are the IOC prefix and robot name
 respectively which are provided when loading the EPICS databases (but could be empty strings). e.g. `dbLoadRecords(dashboard.db, "P=MyIOC:,R=robot1:")`,
@@ -132,3 +133,38 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | IO:SetToolDigitalOut0    | bo     | Tool digital output 0     |
 | IO:SetToolDigitalOut1    | bo     | Tool digital output 1     |
 
+***
+
+## Robotiq Gripper
+
+### *Read*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| RobotiqGripper:Connected    | bi     | Connection status     |
+| RobotiqGripper:Calibrated    | bi     | Calibration status     |
+| RobotiqGripper:IsActive    | bi     | Gripper active status     |
+| RobotiqGripper:IsOpen    | bi     | 1 if gripper open     |
+| RobotiqGripper:IsClosed    | bi     | 1 if gripper closed     |
+| RobotiqGripper:MoveStatusRaw    | longin     |      |
+| RobotiqGripper:MoveStatus    | mbbi     |      |
+| RobotiqGripper:CurrentPosition    | ai     | Current position of gripper     |
+| RobotiqGripper:OpenPosition    | ai     | Open position of gripper     |
+| RobotiqGripper:ClosedPosition    | ai     | Closed position of gripper     |
+
+### *Write*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| RobotiqGripper:Connect    | bo     | Connects to Robotiq gripper     |
+| RobotiqGripper:Activate    | bo     | Activates Robotiq gripper     |
+| RobotiqGripper:AutoCalibrate    | bo     | Calibrates open/close positions     |
+| RobotiqGripper:Open    | bo     | Opens Robotiq gripper     |
+| RobotiqGripper:Close    | bo     | Closes Robotiq gripper     |
+| RobotiqGripper:SetPositionRange    | bo     | Sets min/max posititions     |
+| RobotiqGripper:PositionUnit    | mbbo     |      |
+| RobotiqGripper:MinPosition    | longout     | Minimum gripper position     |
+| RobotiqGripper:MaxPosition    | longout     | Maximum gripper position     |
+| RobotiqGripper:PositionUnitRaw    | longout     |      |
+| RobotiqGripper:SetSpeed    | ao     | Default gripper speed     |
+| RobotiqGripper:SetForce    | ao     | Default gripper force     |
