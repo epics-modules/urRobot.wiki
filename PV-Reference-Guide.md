@@ -102,6 +102,102 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ***
 
+## RTDE Control
+
+### *Inputs*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Control:Connected    | bi     | RTDE Control connection status     |
+| Control:Steady    | bi     | 1 if robot is fully at rest     |
+| Control:ActualQ    | waveform     | Actual joint positions     |
+| Control:ActualQ_index0    | subArray     | Actual joint 1 angle     |
+| Control:ActualQ_index1    | subArray     | actual joint 2 angle     |
+| Control:ActualQ_index2    | subArray     | Actual joint 3 angle     |
+| Control:ActualQ_index3    | subArray     | Actual joint 4 angle     |
+| Control:ActualQ_index4    | subArray     | actual joint 5 angle     |
+| Control:ActualQ_index5    | subArray     | Actual joint 6 angle     |
+| Control:ActualTCPPose    | waveform     | Actual TCP Pose     |
+| Control:pose_index0    | subArray     | X component of TCP pose     |
+| Control:pose_index1    | subArray     | Y component of TCP pose     |
+| Control:pose_index2    | subArray     | Z component of TCP pose     |
+| Control:pose_index3    | subArray     | Roll component of TCP pose     |
+| Control:pose_index4    | subArray     | Pitch component of TCP pose     |
+| Control:pose_index5    | subArray     | Yaw component of TCP pose     |
+
+### *Outputs*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| Control:Disconnect    | bo     | Disconnects from the RTDE interface     |
+| Control:Reconnect    | bo     | Tries reconnecting to the RTDE interface     |
+| Control:ReuploadControlScript    | bo     | Reuploads control script to controller     |
+| Control:StopControlScript    | bo     | Stops the control script     |
+| Control:Asynchronous    | bo     | If 1, moves will be asynchronous     |
+| Control:moveJ    | bo     | Calls moveJ for the commanded joint angles J1Cmd-J6Cmd     |
+| Control:JointSpeed    | ao     | Joint speeds for moveJ     |
+| Control:JointAcceleration    | ao     | Joint accelerations for moveJ     |
+| Control:stopJ    | bo     | Stops motion from moveJ only if asynchronous=True     |
+| Control:auto_moveJ    | bo     | If 1, moveJ runs when JxCmd changes     |
+| $(P)Control:ResetJCmd    | seq     | Resets J1Cmd-J6Cmd to current joint angles     |
+| Control:J1Cmd    | ao     | Commanded angle(deg) for joint 1     |
+| Control:J1TweakVal    | ao     | Joint 1 tweak step size     |
+| Control:J1TweakFwd    | bo     | Tweak joint 1 forward     |
+| Control:J1TweakRev    | bo     | Tweak joint 1 backward     |
+| Control:J1TweakCalcFwd    | calcout     | Tweak joint 1 forwards by J1TweakVal     |
+| Control:J1TweakCalcRev    | calcout     | Tweak joint 1 backwards by J1TweakVal     |
+| Control:J2Cmd    | ao     | Commanded angle(deg) for joint 2     |
+| Control:J2TweakVal    | ao     | Joint 2 tweak step size     |
+| Control:J2TweakFwd    | bo     | Tweak joint 2 forward by J2TweakVal     |
+| Control:J2TweakRev    | bo     | Tweak joint 2 backward by J2TweakVal     |
+| Control:J3Cmd    | ao     | Commanded angle(deg) for joint 3     |
+| Control:J3TweakVal    | ao     | Joint 3 tweak step size     |
+| Control:J3TweakFwd    | bo     | Tweak joint 3 forward by J3TweakVal     |
+| Control:J3TweakRev    | bo     | Tweak joint 3 backward by J3TweakVal     |
+| Control:J4Cmd    | ao     | Commanded angle(deg) for joint 4     |
+| Control:J4TweakVal    | ao     | Joint 4 tweak step size     |
+| Control:J4TweakFwd    | bo     | Tweak joint 4 forward by J4TweakVal     |
+| Control:J4TweakRev    | bo     | Tweak joint 4 backward by J4TweakVal     |
+| Control:J5Cmd    | ao     | Commanded angle(deg) for joint 5     |
+| Control:J5TweakVal    | ao     | Joint 5 tweak step size     |
+| Control:J5TweakFwd    | bo     | Tweak joint 5 forward by J5TweakVal     |
+| Control:J5TweakRev    | bo     | Tweak joint 5 backward by J5TweakVal     |
+| Control:J6Cmd    | ao     | Commanded angle(deg) for joint 6     |
+| Control:J6TweakVal    | ao     | Joint 6 tweak step size     |
+| Control:J6TweakFwd    | bo     | Tweak joint 6 forward by J6TweakVal     |
+| Control:J6TweakRev    | bo     | Tweak joint 6 backward by J6TweakVal     |
+| Control:moveL    | bo     | Move to TCP pose linearly     |
+| Control:stopL    | bo     | Stops motion from moveL only if asynchronous=True     |
+| $(P)Control:ResetPoseCmd    | seq     | Resets the commanded TCP pose to current TCP pose     |
+| Control:PoseXCmd    | ao     | Commanded TCP X     |
+| Control:PoseXTweakVal    | ao     | X TCP pose tweak step size     |
+| Control:PoseXTweakFwd    | bo     | Tweak X TCP pose forward     |
+| Control:PoseXTweakRev    | bo     | Tweak X TCP pose backward     |
+| Control:PoseYCmd    | ao     | Commanded TCP Y     |
+| Control:PoseYTweakVal    | ao     | Y TCP pose tweak step size     |
+| Control:PoseYTweakFwd    | bo     | Tweak Y TCP pose forward     |
+| Control:PoseYTweakRev    | bo     | Tweak Y TCP pose backward     |
+| Control:PoseZCmd    | ao     | Commanded TCP Z     |
+| Control:PoseZTweakVal    | ao     | TCP Z tweak step size     |
+| Control:PoseZTweakFwd    | bo     | Tweak TCP Z forward     |
+| Control:PoseZTweakRev    | bo     | Tweak TCP Z backward     |
+| Control:PoseRollCmd    | ao     | Commanded TCP roll     |
+| Control:PoseRollTweakVal    | ao     | TCP roll tweak step size     |
+| Control:PoseRollTweakFwd    | bo     | Tweak TCP roll forward     |
+| Control:PoseRollTweakRev    | bo     | Tweak TCP roll backward     |
+| Control:PosePitchCmd    | ao     | Commanded TCP pitch     |
+| Control:PosePitchTweakVal    | ao     | TCP pitch tweak step size     |
+| Control:PosePitchTweakFwd    | bo     | Tweak TCP pitch forward     |
+| Control:PosePitchTweakRev    | bo     | Tweak TCP pitch backward     |
+| Control:PoseYawCmd    | ao     | Commanded TCP yaw     |
+| Control:PoseYawTweakVal    | ao     | TCP yaw tweak step size     |
+| Control:PoseYawTweakFwd    | bo     | Tweak TCP yaw forward     |
+| Control:PoseYawTweakRev    | bo     | Tweak TCP yaw backward     |
+| Control:PlayPosePath    | stringout     | Moves through CSV file of EE waypoints     |
+| Control:PlayJointPath    | stringout     | Moves through CSV file of joint angles with given speed, acceleration, blend, and gripper state     |
+
+***
+
 
 ## RTDE I/O 
 
