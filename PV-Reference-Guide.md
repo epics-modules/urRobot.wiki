@@ -10,7 +10,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ## Dashboard
 
-### *Read*
+### *Inputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -26,7 +26,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | Dashboard:LoadedProgram    | stringin     | Current loaded program in the robot controller     |
 | Dashboard:SafetyStatus    | stringin     | Safety status     |
 
-### *Write*
+### *Outputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -51,7 +51,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ## RTDE Receive
 
-### *Read*
+### *Inputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -92,7 +92,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | Receive:JointTemperatures    | waveform     | Joint temperatures in celsius     |
 | Receive:ActualJointVoltages    | waveform     | Actual joint voltages     |
 
-### *Write*
+### *Outputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -105,7 +105,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ## RTDE I/O 
 
-### *Write*
+### *Outputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -137,8 +137,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 ## Robotiq Gripper
 
-### *Read*
-
+### *Inputs*
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
 | RobotiqGripper:Connected    | bi     | Connection status     |
@@ -146,13 +145,13 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | RobotiqGripper:IsActive    | bi     | Gripper active status     |
 | RobotiqGripper:IsOpen    | bi     | 1 if gripper open     |
 | RobotiqGripper:IsClosed    | bi     | 1 if gripper closed     |
-| RobotiqGripper:MoveStatusRaw    | longin     |      |
-| RobotiqGripper:MoveStatus    | mbbi     |      |
-| RobotiqGripper:CurrentPosition    | ai     | Current position of gripper     |
+| RobotiqGripper:CurrentPosition    | ai     | Current position of gripper  |
 | RobotiqGripper:OpenPosition    | ai     | Open position of gripper     |
 | RobotiqGripper:ClosedPosition    | ai     | Closed position of gripper     |
+| RobotiqGripper:MoveStatus    | mbbi     | Enum strings (from MoveStatusRaw) for gripper motion status |
+| RobotiqGripper:MoveStatusRaw    | longin     | Integer representing the gripper motion status (see MoveStatus) |
 
-### *Write*
+### *Outputs*
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
@@ -162,9 +161,9 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | RobotiqGripper:Open    | bo     | Opens Robotiq gripper     |
 | RobotiqGripper:Close    | bo     | Closes Robotiq gripper     |
 | RobotiqGripper:SetPositionRange    | bo     | Sets min/max posititions     |
-| RobotiqGripper:PositionUnit    | mbbo     |      |
-| RobotiqGripper:MinPosition    | longout     | Minimum gripper position     |
-| RobotiqGripper:MaxPosition    | longout     | Maximum gripper position     |
-| RobotiqGripper:PositionUnitRaw    | longout     |      |
 | RobotiqGripper:SetSpeed    | ao     | Default gripper speed     |
 | RobotiqGripper:SetForce    | ao     | Default gripper force     |
+| RobotiqGripper:PositionUnit    | mbbo     | Enum strings for position units  |
+| RobotiqGripper:MinPosition    | longout     | Minimum gripper position     |
+| RobotiqGripper:MaxPosition    | longout     | Maximum gripper position     |
+| RobotiqGripper:PositionUnitRaw    | longout     | Integer representing position units     |
