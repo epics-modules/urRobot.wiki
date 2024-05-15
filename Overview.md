@@ -1,5 +1,3 @@
-# Overview
-
 This goal of this support package is to provide an interface for controlling a Universal Robots E-series
 robot arm through EPICS. It achieves this through an EPICS asyn layer on top of the [ur_rtde](https://gitlab.com/sdurobotics/ur_rtde) library. The basic idea is as follows: for each *interface* in the `ur_rtde`
 library, create an `asynPortDriver` with parameters corresponding to functions in the `ur_rtde` library.
