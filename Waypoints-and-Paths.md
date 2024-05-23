@@ -124,7 +124,7 @@ above example substitutions file, if you wanted to move the robot linearly in jo
 the "Home" position, from the command line you could simply run `caput WaypointJ:1:moveJ.PROC 1`. As with the previous example,
 you typically would use the provided CSS-Phoebus screens which have a "Go" button next to each waypoint.
 
-*Image of waypoint GUIs goes here*
+![waypointJ_gui1](https://github.com/BCDA-APS/urRobot/assets/45540813/165bc6cf-fbc1-4d1d-b8a8-3138ee6a9120)
 
 
 # Paths
