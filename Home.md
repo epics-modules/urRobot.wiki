@@ -12,6 +12,7 @@
 ![cartesian_waypoints_1-10_gui](https://github.com/BCDA-APS/urRobot/assets/45540813/5e7bb18d-ccce-4d9a-957e-360073427311)
 
 
-![robotiq_gripper_gui](https://github.com/BCDA-APS/urRobot/assets/45540813/db4d4cb3-07ac-4324-b506-ffd8891ac05f)
+![robotiq_gripper_gui](https://github.com/BCDA-APS/urRobot/assets/45540813/656fa2a1-f8bb-497d-a240-54b3379e25f5)
+
 
 
