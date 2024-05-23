@@ -108,7 +108,7 @@ you can enter that information in this substitutions file.
 After `waypointJ.db` and `waypointL.db` are loaded, another database called `path.db` is loaded. This adds functionality
 for moving through a path of waypoints and is discussed in greater detail in the **Paths** section.
 
-***Defining a Waypoint***
+### *Defining a Waypoint*
 
 Although you can enter in the coordinates of a waypoint manually, it is often more useful to move the robot
 to a position, then save the current position as a waypoint. For example, looking at the above example substitutions
@@ -117,7 +117,7 @@ to this position but in cartesian coordinates (perhaps to define a home position
 command line you could simply run `caput WaypointL:1:Reset.PROC 1`. Often you would use the provided CSS-Phoebus
 screens which have a "Set" button next to each waypoint which executes the same CA put.
 
-***Moving to a Waypoint***
+### *Moving to a Waypoint*
 
 Moving to a waypoint is as simple as processing the associated `moveJ` or `moveL` record for a given waypoint. In the
 above example substitutions file, if you wanted to move the robot linearly in joint space from its current position to
@@ -156,7 +156,7 @@ and the waypoints are considered reached when the `A$(P)$(R)Control:AsyncMoveDon
 
 *Image of path GUIs goes here*
 
-***Overriding Gripper States***
+### *Overriding Gripper States*
 
 Since a waypoint includes the gripper state, two waypoints are needed even if the robot's configuration differs only by gripper
 state. For example, imagine a pick and place operation where you want to pick up an object at point A and move it to point B,
