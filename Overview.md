@@ -1,9 +1,16 @@
+# Overview
 This goal of this support package is to provide an interface for controlling a Universal Robots E-series
 robot arm through EPICS. It achieves this through an EPICS asyn layer on top of the [ur_rtde](https://gitlab.com/sdurobotics/ur_rtde) library. The basic idea is as follows: for each *interface* in the `ur_rtde`
 library, create an `asynPortDriver` with parameters corresponding to functions in the `ur_rtde` library.
 Then, create EPICS databases with asyn device types to connect EPICS records to each function call.
 This support module and the associated records can then be loaded into an EPICS IOC,
 enabling a user to control/monitor the robot by writing/reading EPICS PVs.
+
+## Key Features
+- Access to large number of UR robot commands and status information
+- Control individual joints and end-effector position
+- Define waypoints in EPICS PVs which have associated `move` functions to move the robot to a waypoint
+- Program the robot to follow a path defined by a series of waypoint PVs specified in a text file
 
 
 ## Interfaces
@@ -76,6 +83,3 @@ Below is an example of how the RTDE I/O interface can be loaded from an EPICS IO
 RTDEInOutConfig("asyn_rtde_io", "192.168.1.1")
 dbLoadRecords("$(URROBOT)/db/rtde_io.db", "P=$(PREFIX), R=, PORT=asyn_rtde_io, ADDR=0")
 ```
-
-
-
