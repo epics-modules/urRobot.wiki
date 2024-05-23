@@ -115,7 +115,7 @@ to a position, then save the current position as a waypoint. For example, lookin
 file, if the robot is in the "Home" position defined by `WaypointJ:1`, and you wanted to also set the `WaypointL:1`
 to this position but in cartesian coordinates (perhaps to define a home position for the end-effector), from the 
 command line you could simply run `caput WaypointL:1:Reset.PROC 1`. Often you would use the provided CSS-Phoebus
-screens which have a "Set" button next to each waypoint which executes the same CA put.
+screens which have a "HERE" button next to each waypoint which executes the same CA put.
 
 ### *Moving to a Waypoint*
 
