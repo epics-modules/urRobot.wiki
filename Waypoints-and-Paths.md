@@ -155,7 +155,9 @@ the RTDE Control CSS-Phoeubus screen. In this case, the robot will move to `Wayp
 the state defined by `WaypointL:1:Gripper`, then move to `WaypointL:2`, and so on. All operations here are done asynchronously
 and the waypoints are considered reached when the `A$(P)$(R)Control:AsyncMoveDone` is set to 1.
 
-*Image of path GUIs goes here*
+UR RTDE Control GUI with ability to load and play a path from a text file:
+![rtde_control_gui1](https://github.com/BCDA-APS/urRobot/assets/45540813/fcf987da-de63-4955-af81-8747fe810c0e)
+
 
 ### *Overriding Gripper States*
 
