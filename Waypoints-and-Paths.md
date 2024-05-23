@@ -28,7 +28,7 @@ gripper state specified by the waypoint.
 and acheivable. This is especially true if the current position position is very far from the waypoint.
 It is important to use intermediate points between distant waypoints.
 
-## Using Waypoints
+## Usage
 
 Assuming you have an IOC built with `urRobot` support, copy
 urRobot/iocs/urExample/iocBoot/iocurExample/waypoints.substitutions to you iocBoot/iocxxx directory.
@@ -137,7 +137,7 @@ waypoints substitutions file as is done in the example previously.
 Since waypoints also define a gripper state, a path can not only be used to program the robot to follow a path, but also 
 to program pick and place operations.
 
-## Using Paths
+## Usage
 
 Assuming you have already created waypoints as discussed previously, creating a path is as simple as entering the PV names
 of the move commands for the waypoints that make up the path in a text file. For example, if I have defined the following
