@@ -1,4 +1,3 @@
-EPICS urRobot Support Module
 ![dashbord_gui](https://github.com/BCDA-APS/urRobot/assets/45540813/1a5a86df-03f5-4c2f-9224-3d46711fa0c2)
 ![robotiq_gripper_gui](https://github.com/BCDA-APS/urRobot/assets/45540813/db4d4cb3-07ac-4324-b506-ffd8891ac05f)
 ![rtde_control_gui1](https://github.com/BCDA-APS/urRobot/assets/45540813/89adfb60-8f70-40a9-8d4c-8488d87bf232)
