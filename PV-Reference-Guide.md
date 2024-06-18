@@ -312,3 +312,16 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | WaypointL:$(N):Reached    | luascript     | 1 when robot is at waypoint otherwise 0     |
 | WaypointL:$(N):Reset    | seq     | Sets waypoint to the current location     |
 | WaypointL:$(N):moveJ    | bo     | Executes a moveL to the waypoint if waypoint is enabled    |
+
+***
+
+## path.db
+
+### *Outputs*
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| $(P)PathPvFile    | stringout     | Filepath to path file with PV names     |
+| $(P)PlayPathFromPvFile    | luascript     | Moves robot through waypoint PVs specified in PathPvFile     |
+| $(P)PathPvDescFile    | stringout     | Filepath to path file with PV description string names     |
+| $(P)PlayPathFromPvDescFile    | luascript     | Moves robot through waypoint PVs specified in PathPvDescFile     |
