@@ -262,3 +262,49 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 | RobotiqGripper:MinPosition    | longout     | Minimum gripper position     |
 | RobotiqGripper:MaxPosition    | longout     | Maximum gripper position     |
 | RobotiqGripper:PositionUnitRaw    | longout     | Integer representing position units     |
+
+***
+
+## waypointJ.db
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| $(P)$(R=)WaypointJ:$(N)    | stringout     | Waypoint name     |
+| $(P)$(R=)WaypointJ:$(N):Enabled    | bo     | 1 if waypoint is enabled otherwise 0     |
+| $(P)$(R=)WaypointJ:$(N):SetEnabled    | bo     | Sets Waypoint:$(N):Enabled to 1     |
+| $(P)$(R=)WaypointJ:$(N):J1    | ao     | Joint 1 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):J2    | ao     | Joint 2 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):J3    | ao     | Joint 3 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):J4    | ao     | Joint 4 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):J5    | ao     | Joint 5 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):J6    | ao     | Joint 6 angle for waypoint     |
+| $(P)$(R=)WaypointJ:$(N):Gripper    | bo     | Gripper state at waypoint     |
+| $(P)$(R=)WaypointJ:$(N):Speed    | ao     | Speed when moving to waypoint     |
+| $(P)$(R=)WaypointJ:$(N):Acceleration    | ao     | Acceleration when moving to waypoint     |
+| $(P)$(R=)WaypointJ:$(N):Blend    | ao     | Blend when moving to waypoint     |
+| $(P)$(R=)WaypointJ:$(N):Reached    | luascript     | 1 when robot is at waypoint otherwise 0     |
+| $(P)$(R=)WaypointJ:$(N):Reset    | seq     | Sets waypoint to the current location     |
+| $(P)$(R=)WaypointJ:$(N):moveJ    | bo     | Executes a moveJ to the waypoint if waypoint is enabled    |
+
+***
+
+## waypointL.db
+
+| Record  | Type   | Description   |
+|-------------- | -------------- | -------------- |
+| $(P)$(R=)WaypointL:$(N)    | stringout     | Waypoint name     |
+| $(P)$(R=)WaypointL:$(N):Enabled    | bo     | 1 if waypoint is enabled otherwise 0     |
+| $(P)$(R=)WaypointL:$(N):SetEnabled    | bo     | Sets Waypoint:$(N):Enabled to 1     |
+| $(P)$(R=)WaypointL:$(N):J1    | ao     | X position of waypoint     |
+| $(P)$(R=)WaypointL:$(N):J2    | ao     | Y position of waypoint     |
+| $(P)$(R=)WaypointL:$(N):J3    | ao     | Z position of waypoint     |
+| $(P)$(R=)WaypointL:$(N):J4    | ao     | Roll angle of waypoint     |
+| $(P)$(R=)WaypointL:$(N):J5    | ao     | Pitch angle of waypoint     |
+| $(P)$(R=)WaypointL:$(N):J6    | ao     | Yaw angle of waypoint     |
+| $(P)$(R=)WaypointL:$(N):Gripper    | bo     | Gripper state at waypoint     |
+| $(P)$(R=)WaypointL:$(N):Speed    | ao     | Speed when moving to waypoint     |
+| $(P)$(R=)WaypointL:$(N):Acceleration    | ao     | Acceleration when moving to waypoint     |
+| $(P)$(R=)WaypointL:$(N):Blend    | ao     | Blend when moving to waypoint     |
+| $(P)$(R=)WaypointL:$(N):Reached    | luascript     | 1 when robot is at waypoint otherwise 0     |
+| $(P)$(R=)WaypointL:$(N):Reset    | seq     | Sets waypoint to the current location     |
+| $(P)$(R=)WaypointL:$(N):moveJ    | bo     | Executes a moveL to the waypoint if waypoint is enabled    |
