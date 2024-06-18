@@ -321,7 +321,7 @@ robot controller, `caput Dashboard:Play 1` and `caput Dashboard:Play.PROC 1` (an
 
 | Record  | Type   | Description   |
 |-------------- | -------------- | -------------- |
-| $(P)PathPvFile    | stringout     | Filepath to path file with PV names     |
-| $(P)PlayPathFromPvFile    | luascript     | Moves robot through waypoint PVs specified in PathPvFile     |
-| $(P)PathPvDescFile    | stringout     | Filepath to path file with PV description string names     |
-| $(P)PlayPathFromPvDescFile    | luascript     | Moves robot through waypoint PVs specified in PathPvDescFile     |
+| PathPvFile    | stringout     | Filepath to path file with PV names     |
+| PlayPathFromPvFile    | luascript     | Moves robot through waypoint PVs specified in PathPvFile     |
+| PathPvDescFile    | stringout     | Filepath to path file with PV description string names     |
+| PlayPathFromPvDescFile    | luascript     | Moves robot through waypoint PVs specified in PathPvDescFile     |
